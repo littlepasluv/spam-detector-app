@@ -1,0 +1,20 @@
+{
+  "messages": 5520,
+  "unique_messages": 2573,
+  "train": 2058,
+  "test": 515,
+  "precision_spam": 1.0,
+  "recall_spam": 0.9366197183098591,
+  "f1_spam": 0.9672727272727273,
+  "accuracy": 0.9825242718446602,
+  "confusion_matrix": [
+    [
+      373,
+      0
+    ],
+    [
+      9,
+      133
+    ]
+  ]
+}
